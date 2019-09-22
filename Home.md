@@ -1,3 +1,5 @@
+### Ignore WIKI. It is for an older version of this script. Needs updating.
+
 ## Welcome to the simpchin_detect wiki!
 
 **Instructions**:
